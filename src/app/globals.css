@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FEF2F6;
+    --foreground: #231F20;
+    --card: #FFFFFF;
+    --card-foreground: #231F20;
+    --primary: #F7A7C2;
+    --primary-foreground: #231F20;
+    --secondary: #FDEBF2;
+    --secondary-foreground: #231F20;
+    --muted: #FDEBF2;
+    --muted-foreground: #5E5055;
+    --accent: #EEA4BD;
+    --border: #FED4E0;
+  }
+
+  body {
+    background-color: #FEF2F6;
+    color: #231F20;
+    font-family: 'Manrope', var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif {
+    font-family: 'Cormorant Garamond', var(--font-cormorant), Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Custom Scrollbar - Soft Petal Rose */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FEF2F6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F7A7C2;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D87498;
+}
+
+/* Luxury Card & Glass Effects */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid #FED4E0;
+  box-shadow: 0 10px 30px -10px rgba(58, 23, 39, 0.08);
+}
+
+.pink-gradient-text,
+.gold-gradient-text {
+  background: linear-gradient(135deg, #8A246B 0%, #D87498 50%, #B8476F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.royal-gradient-btn {
+  background: linear-gradient(135deg, #F7A7C2 0%, #EE9BB6 100%);
+  color: #231F20;
+  box-shadow: 0 8px 25px -4px rgba(247, 167, 194, 0.45);
+}
+
+.pink-border-gradient,
+.gold-border-gradient {
+  border-image: linear-gradient(to right, #F7A7C2, #FDEBF2, #F7A7C2) 1;
+}
+
+/* Soft Subtle Texture Background */
+.bg-subtle-pattern {
+  background-color: #FEF2F6;
+  background-image: radial-gradient(#EEA4BD 0.85px, transparent 0.85px);
+  background-size: 24px 24px;
+}
